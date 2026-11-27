@@ -15,12 +15,13 @@ find_package(robot4ws_msgs REQUIRED)
 include_directories(include)
 
 add_executable(robot4ws_teleop_logi_controller_node src/teleop_joy_node.cpp)
-ament_target_dependencies(robot4ws_teleop_logi_controller_node
-  rclcpp
-  geometry_msgs
-  sensor_msgs
-  std_msgs
-  robot4ws_msgs
+target_link_libraries(robot4ws_teleop_logi_controller_node 
+  PRIVATE
+  rclcpp::rclcpp
+  ${geometry_msgs_TARGETS}
+  ${sensor_msgs_TARGETS}
+  ${std_msgs_TARGETS}
+  ${robot4ws_msgs_TARGETS}
 )
 
 install(TARGETS robot4ws_teleop_logi_controller_node

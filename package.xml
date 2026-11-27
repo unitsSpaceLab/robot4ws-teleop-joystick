@@ -4,7 +4,7 @@
   <name>robot4ws_teleop_joystick</name>
   <version>2.0.0</version>
   <description>The robot4ws_teleop_joystick (LOGITECH) package for ROS2</description>
-  <maintainer email="khalid.bourr@gmail.com">Khalid BOURR</maintainer>
+  <maintainer email="smcotti@gmail.com">Simone COTTIGA</maintainer>
   <license>GPLv3</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
